@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>visitkort</title>
+    <style>
+        body{
+            background-image: url(dav.png) ;
+        }
+        h1
+        {
+            color: rgb(219, 18, 18);
+            text-align: center;
+        }
+        #box
+        {
+           width: 300px;
+           border: 15px solid rgb(122, 133, 122);
+           padding: 50px;
+           margin: 20px;
+           background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="page1">
+        
+    <h1>Här kan skapa ett visitkort för se design</h1>
+    <br>
+    <div id="box">
+    <h2> Beställ ditt visitkort här: </h2>
+    <form action="/action_page.php"> <!--hjälpa att tabort text och restart alla text-->
+    <p style="font-family: 'Courier New', Courier, monospace;"> Företag...&nbsp;&nbsp;<input type="text" id="txt">
+
+        <br> Efternamn...<input type="text" id="txt1">
+
+        <br>Förnamn...&nbsp;&nbsp;<input type="text" id="txt2">
+        <br>Title...&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" id="txt3">
+        <br>Telefon...&nbsp;&nbsp;<input type="tel" id="telefon">
+        <br>e-post...&nbsp;&nbsp;&nbsp;<input type="email" id="email">
+
+
+        <br>Bakgrundsfärg...&nbsp;<select name="färg" id="färg">
+            <option value="#00CCFF">Ljusblå</option>
+            <option value="#CCFF99">Ljusgul</option>
+            <option value="#FFFFFF">Vit</option>
+            <option value="#00FFFF">Turkos</option>
+        </select> 
+
+        <br>Textfärg...&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<select name="textfärg" id="textfärg">
+            <option value="#000000">Svart</option>
+            <option value="#0000FF">Blå</option>
+            <option value="#FF0000">Röd</option>
+            <option value="#003300">Mörkgrön</option>
+        </select>
+
+        <br>Typsnitt...&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <select name="font" id="font">
+            <option value="Verdana">Verdana</option>
+            <option value="Ariel">Ariel</option><option value="Tahoma">Tahoma</option>
+            <option value="Impact">Impact</option>
+        </select>
+        <br>
+        <br>
+        <br>
+        <input type="button" id="byt2" value="Skriva ut">
+        <input type="reset" value="Reset">
+
+    </p>
+</form>
+</div>
+</div>
+    <div id="page2">
+    </div>
+
+
+    <script>
+        "use strict"; /* control. always use strict to write secure.*/
+
+        document.addEventListener("DOMContentLoaded", function(){
+            document.getElementById("page2").style.display="none"; //hide div with name "page2"
+            
+            
+            document.getElementById("byt2").addEventListener("click", function(){
+                document.getElementById("page1").style.display="none"; //hide div page1
+                document.getElementById("page2").style.display="block";//show div page 2
+                
+                var txt = document.getElementById("txt").value;
+                var txt1 =document.getElementById("txt1").value;
+                var txt2 =document.getElementById("txt2").value;
+                var txt3= document.getElementById("txt3").value;
+                var telefon=document.getElementById("telefon").value;
+                var txt4=document.getElementById("email").value;
+
+                
+                var färg = document.getElementById("färg");
+                document.getElementById("page2").style.backgroundColor = färg.value;
+                
+                var textfärg = document.getElementById("textfärg");
+                document.getElementById("page2").style.color = textfärg.value;
+
+                var font = document.getElementById("font");
+                document.getElementById("page2").style.fontFamily=font.value;
+
+                var page2=document.getElementById("page2");
+                
+                page2.innerHTML = "<div id=kort>" + "<h2> " + txt + "</h2>" + "</div>" + "<br>" + txt1 + "&nbsp;" + txt2 + "<br />"
+                 + txt3 + "<br>" + telefon + "<br>" + txt4 + "";
+                 
+            });
+            
+        
+        
+        })
+
+
+    </script>
+    
+</body>
+</html>
