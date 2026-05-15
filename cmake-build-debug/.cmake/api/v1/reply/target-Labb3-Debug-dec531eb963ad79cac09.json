@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "Labb2.exe"
+			"path" : "Labb3.exe"
 		},
 		{
-			"path" : "Labb2.pdb"
+			"path" : "Labb3.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -52,17 +52,11 @@
 			},
 			"sourceIndexes" : 
 			[
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6
+				0
 			]
 		}
 	],
-	"id" : "Labb2::@6890427a1f51a3e7e1df",
+	"id" : "Labb3::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -82,8 +76,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "Labb2",
-	"nameOnDisk" : "Labb2.exe",
+	"name" : "Labb3",
+	"nameOnDisk" : "Labb3.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -95,13 +89,7 @@
 			"name" : "Source Files",
 			"sourceIndexes" : 
 			[
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6
+				0
 			]
 		}
 	],
@@ -111,42 +99,6 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "main.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "shape.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "RoundedRectangles.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "Rectangles.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "Parallelepipeds.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "Cirkle.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "Cylinder.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],
