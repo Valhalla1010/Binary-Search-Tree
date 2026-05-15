@@ -1,39 +1,41 @@
-1. Objective
+Objective
 
-The goal of this assignment is to create an ER diagram based on a business/textual description and ensure that it fulfills the requirements of the business. Your ER diagram will serve as the foundation for a functional database in a later design step. Therefore, all assumptions you make must be clearly justified.
+The goal of this laboratory assignment is to be able, based on an ER diagram, to perform the following:
 
-Your assumptions must not remove or contradict any part of the original business description; they may only add clarifications where necessary.
+Create base relations from an ER diagram using the appropriate rules.
+Select and correct key attributes (primary keys and therefore foreign keys).
+Use SQL to create a database, insert data, and execute SQL queries against it.
+Preparation
 
-2. Preparation
+Before starting, make sure you have studied chapters 5–8 in the course literature and reviewed the course materials related to these chapters. It is important that you have practiced the SQL examples from lectures.
 
-Before starting, make sure you have read chapters 1–4 in the course literature, especially chapters 2 and 3 on ER modeling.
+Submission Requirements
 
-3. Submission Requirements
+After a completed and approved presentation, you must submit the following:
 
-You must submit an ER diagram in PDF or Word format, including clearly described assumptions if any are made. You must also present your ER diagram before submitting.
+The ER diagram from Laboratory 1 together with the corresponding relational schema (base relations).
+All SQL code used to create and populate the database. Note that SQL code should preferably be placed in separate files with the extension .sql.
+All SQL queries you have executed on the database together with their results.
+Assignment
 
-4. Assignment: Business Description
+For this laboratory assignment, you will use the ER diagram you created in Laboratory 1. Review it and perform the following steps:
 
-The text below describes a film rental company that wants to create a database for its operations.
+Convert the diagram into base relations according to relational database rules. Make sure to clearly mark primary keys (PK) and foreign keys (FK) for all relations.
+Use SQL to implement the database in a DBMS, in this case MariaDB or MySQL.
+Insert sample (fictional) data into the tables in the database. You may use IMDb as a reference for realistic data.
+Create SQL queries that retrieve different types of information from the database. You must first write each query in natural Swedish, and then implement the corresponding SQL query.
+Required SQL Queries
 
-The company has stores across the country. For each store, the following information is stored: phone number and address, which consists of street, city, house number, and postal code. Each store has a name and a unique number.
+Your SQL statements must include the following:
 
-Employees in a store have a manager. For employees, the system stores name, salary, and employee number.
+A query using an inequality condition (!=)
+A query using LIKE on a text field
+A query on a DATE column using BETWEEN ... AND ...
+A query with GROUP BY including at least one aggregate function (e.g. MIN, MAX, AVG, COUNT)
+A query with GROUP BY and HAVING
+A query with ORDER BY
+A query or SQL statement using DELETE or UPDATE
 
-Stores offer films to members. A person is a member of only one store. Information stored about films includes duration, title, film number, and the names of the main actors and the director. Sometimes a film has two directors.
+If none of the previous queries includes a subquery, you must create a SQL query that uses a subquery. Depending on your tables, an example could be:
 
-The rental price of a film varies depending on the store it is rented from. A film can have multiple copies in a store. All copies share the same film number. The same film number is used across all stores.
-
-Each film is placed on a shelf that has a number. Shelf numbers may be reused in different locations.
-
-The role of a person can vary from one film to another. For example, a director may also act in a film as an actor.
-
-Each film belongs to a main category such as Action, Comedy, Horror, etc.
-
-Employees are interested in knowing whether a film is available for rental. Therefore, the system must track the availability status of a film. When all copies of a film in a store are rented out, its status becomes "Not Available"; otherwise, it is "Available".
-
-If a film is not available, a member can reserve it. For each reservation, the system must store the member number, film number, and the latest date by which the member wants the film. If the film is not available by that date, the reservation is removed.
-
-The information stored about a member includes name, address, and the date the membership started. Each member is assigned a unique membership number across all stores.
-
-Rental information includes the rental date and return date. A special aspect of rentals is that each rented film may have different return dates.
+List the stores that have the most expensive movies.
