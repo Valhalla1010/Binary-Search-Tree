@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.24)
-project(Labb3)
+project(Labb4)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(Labb3 main.cpp)
+add_executable(Labb4 main.cpp MailBox.cpp Email.cpp)

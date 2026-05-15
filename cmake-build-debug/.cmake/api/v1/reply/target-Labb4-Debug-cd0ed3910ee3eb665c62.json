@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "Labb3.exe"
+			"path" : "Labb4.exe"
 		},
 		{
-			"path" : "Labb3.pdb"
+			"path" : "Labb4.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -52,11 +52,13 @@
 			},
 			"sourceIndexes" : 
 			[
-				0
+				0,
+				1,
+				2
 			]
 		}
 	],
-	"id" : "Labb3::@6890427a1f51a3e7e1df",
+	"id" : "Labb4::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -76,8 +78,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "Labb3",
-	"nameOnDisk" : "Labb3.exe",
+	"name" : "Labb4",
+	"nameOnDisk" : "Labb4.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -89,7 +91,9 @@
 			"name" : "Source Files",
 			"sourceIndexes" : 
 			[
-				0
+				0,
+				1,
+				2
 			]
 		}
 	],
@@ -99,6 +103,18 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "MailBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Email.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],
