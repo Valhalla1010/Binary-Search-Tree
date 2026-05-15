@@ -1,0 +1,87 @@
+html{
+    height: 100%;
+
+}
+
+body{
+    display: flex;
+    position: relative;
+    place-items: center ;
+    margin: 25px;
+    padding: 10px;
+    background-image: url("CircuitPrimary.svg");
+    background-repeat: no-repeat;
+    background-position: 0%;
+    background-size: cover;
+    
+    
+    
+}
+
+
+#head{/*bottom*/
+    
+    width: 100px;
+    height: 200px;
+    
+}
+
+#from
+{/*box ke text hast */
+    
+    width: 900px;
+    margin: 100px;
+    padding: 50px;
+    border-radius: 20px;
+    background: rgba(248, 245, 245, 0.863);
+    font-family: serif;
+    font-size: large;
+    color: #000000e3;
+    
+}
+
+
+
+button{ 
+    display:grid;
+    font-family: 'Courier New', Courier, monospace;
+    place-items: center;
+    width: 140px;
+    height: 30px;
+    background: rgba(4, 235, 100, 0.877);
+    
+}
+
+button:hover{
+   opacity: 0.25;
+}
+
+
+
+#exitbtn{
+    position: relative;
+    left: 0%;
+}
+
+#login{
+    position: fixed;
+    left: 40%;
+    top: 40%;
+    
+    width: 20%;
+    border-radius: 1.25rem;
+    background: #08e708de;
+    padding: 70px 30px 44px;
+    text-align: center;
+}
+
+
+
+#loginbtn{
+    position: relative;
+    right: 0%;
+    background-color: #2a07f3;
+   
+    color: rgb(248, 9, 61);
+    width: 50%;
+}
