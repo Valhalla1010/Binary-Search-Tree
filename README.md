@@ -24,4 +24,5 @@ use objects of other types as data members in a class
 5. choose an alternative
 
     choose 1 for search with namn
+    
     choose 2 for search with city
